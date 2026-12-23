@@ -1,0 +1,9 @@
+torch>=2.4
+transformers>=5.0
+huggingface_hub
+numpy
+soundfile                 # reads wav / flac without ffmpeg
+torchaudio                # only needed when a non-16 kHz file has to be read without ffmpeg
+# ffmpeg (system package, recommended): mp3 / m4a / mp4 / ogg input
+# for --mode best only; needs a C++ compiler:
+#   pip install https://github.com/kpu/kenlm/archive/master.zip

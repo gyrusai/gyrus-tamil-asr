@@ -1,0 +1,4 @@
+models/
+transcripts/
+__pycache__/
+.venv/
